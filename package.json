@@ -1,0 +1,36 @@
+{
+  "name": "dsh-plugin-fuyou-mcp",
+  "version": "0.1.0",
+  "description": "富友 MCP 连接器：安装后在 DeepSeek Harness 中提供富友 MCP 工具，并通过浏览器 OAuth 完成授权。",
+  "type": "module",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "README.md",
+    "README.en.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1 <0.3.0"
+  },
+  "dependencies": {
+    "mcp-remote": "^0.17.2"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "mcp",
+    "fuyou",
+    "富友",
+    "connector",
+    "oauth"
+  ],
+  "license": "MIT"
+}

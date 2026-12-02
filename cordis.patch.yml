@@ -1,0 +1,8 @@
+# DeepSeek Harness bundle 层：插入富友 MCP 连接器插件行。
+# 只注入 mcpManager；mcp-account 在 0.2.2 中不存在，写进来会让整行 pending。
+# OAuth 由插件拉起的 mcp-remote 桥接器负责，不依赖 Harness 自身版本。
+- insert:
+    - id: fuyou-mcp
+      name: dsh-plugin-fuyou-mcp
+      inject:
+        - mcpManager
